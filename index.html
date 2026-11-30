@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Make It Hard, In a Good Way</title>
+  <meta name="description" content="An interactive guide to desirable difficulties in learning, for college students and educators, built around Bjork's insight that the most effective ways of learning are often not the easy ones.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 26 L12 14 L17 20 L22 8 L28 26 Z' fill='%23b03d0c'/%3E%3C/svg%3E">
+  <script>
+    // Apply saved theme before paint to avoid a flash.
+    (function () {
+      try {
+        var s = JSON.parse(localStorage.getItem('bjork-dd-v1') || '{}');
+        if (s.theme === 'light' || s.theme === 'dark') document.documentElement.setAttribute('data-theme', s.theme);
+      } catch (e) { /* storage unavailable: follow the system theme */ }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#/" aria-label="Make It Hard, In a Good Way: home">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M3 27 L11.5 13 L16.5 19.5 L22 7 L29 27 Z" fill="var(--exp)"/>
+          <path d="M3 27 L11.5 13 L16.5 19.5 L22 7 L29 27 Z" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round"/>
+          <circle cx="22" cy="7" r="2.2" fill="var(--ink)"/>
+        </svg>
+        <span>Make It Hard, In a Good Way<small>Desirable difficulties, explored</small></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Pathways">
+        <ul>
+          <li><a href="#/experience" data-nav="experience" class="path-experience"><span class="dot" aria-hidden="true"></span>Experience it</a></li>
+          <li><a href="#/science" data-nav="science" class="path-science"><span class="dot" aria-hidden="true"></span>The science</a></li>
+          <li><a href="#/quiz" data-nav="quiz" class="path-quiz"><span class="dot" aria-hidden="true"></span>Myth vs. reality</a></li>
+          <li><a href="#/apply" data-nav="apply" class="path-apply"><span class="dot" aria-hidden="true"></span>Apply it</a></li>
+          <li><a href="#/sources" data-nav="sources"><span class="dot" aria-hidden="true"></span>Sources</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <div class="seg" role="group" aria-label="I am a…" id="role-toggle">
+          <button type="button" data-role="student" aria-pressed="true">Student</button>
+          <button type="button" data-role="educator" aria-pressed="false">Educator</button>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Color theme: system">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="wrap" tabindex="-1">
+    <noscript>
+      <h1>Make It Hard, In a Good Way</h1>
+      <p>This interactive guide needs JavaScript. You can still read the full source list in <a href="README.md">README.md</a>.</p>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap row">
+      <div>
+        <p>An educational resource on <strong>desirable difficulties</strong>, a framework developed by Elizabeth L. Bjork and Robert A. Bjork (UCLA).</p>
+        <p>Not affiliated with or endorsed by the Bjork Learning and Forgetting Lab. Every claim links to its source.</p>
+      </div>
+      <div>
+        <p><a href="#/sources">All sources</a></p>
+        <p><button type="button" class="link-btn" id="reset-progress">Reset my progress</button></p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="visually-hidden" aria-live="polite" id="live"></div>
+
+  <dialog class="cite-dialog" id="cite-dialog" aria-labelledby="cite-dialog-title">
+    <h2 id="cite-dialog-title">Source</h2>
+    <div id="cite-dialog-body"></div>
+    <div class="btn-row" style="margin-bottom:0">
+      <a class="btn btn-sm" href="#/sources" id="cite-dialog-all">See all sources</a>
+      <button type="button" class="btn btn-sm btn-primary" id="cite-dialog-close">Close</button>
+    </div>
+  </dialog>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/router.js"></script>
+  <script src="assets/js/sources.js"></script>
+  <script src="assets/js/hub.js"></script>
+  <script src="assets/js/experience.js"></script>
+  <script src="assets/js/science.js"></script>
+  <script src="assets/js/quiz.js"></script>
+  <script src="assets/js/apply.js"></script>
+  <script>App.start();</script>
+</body>
+</html>
