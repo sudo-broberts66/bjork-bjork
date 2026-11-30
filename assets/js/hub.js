@@ -23,8 +23,8 @@
           '<h1 id="home-title" class="visually-hidden" tabindex="-1">Make It Hard, In a Good Way</h1>' +
           '<figure class="quote fade-in">' +
             '<span class="quote-mark" aria-hidden="true">“</span>' +
-            '<blockquote><p>The most important message is that learners should break away from the misconception that ' +
-              '<span class="hl">the most effective ways of learning are those that make learning easy.</span></p></blockquote>' +
+            '<blockquote><p>The most important message is that learners should break away from ' +
+              '<span class="hl">the misconception that the most effective ways of learning are those that make learning easy.</span></p></blockquote>' +
             '<figcaption>Robert A. Bjork &amp; Veronica X. Yan, 2014 ' + App.cite('bjorkyan2014') +
               '<br><span class="small">The idea behind it, <em>desirable difficulties</em>, comes from decades of work by Elizabeth L. Bjork and Robert A. Bjork at UCLA.</span></figcaption>' +
           '</figure>' +
